@@ -1,13 +1,7 @@
 ### Hi there fellow devoloper 👋
 ### How is it going?
 
-<p align="center">
-  
-  I'm NOT very best at luaU although its mascot is addorable
-  <br>
-  <br>
-  <img src="https://luau.org/_astro/mascot.iwZjauS8_1jdjiU.webp" alt="Hina - Luau Mascot" width="300">
-</p>
+I'll say that, I was a unconventional person ever!
 
 
 <!--
