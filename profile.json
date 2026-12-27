@@ -43,6 +43,10 @@
     "title": "About me",
     "items": [
       {
+        "icon": "brand:roblox",
+        "label": "I work on overgrown"
+      },
+      {
         "icon": "brand:robloxstudio",
         "label": "Roblox Developer"
       },
@@ -142,7 +146,7 @@
       },
       "zune-nix": {
         "icon": "brand:zig",
-        "text": "A fork of Zig based luau runtime (zune)\nfor nix and nixOS system"
+        "text": "A fork of Zig based luau runtime (zune)\nwith not merged yet nix/nixOS support"
       },
       "compli-tools": {
         "icon": "brand:luau"
