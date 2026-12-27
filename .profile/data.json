@@ -1,5 +1,5 @@
 {
- "key": "ae65b3a6",
+ "key": "228671a0",
  "stars": 3,
  "contributions": 561,
  "repos": 15,
@@ -135,7 +135,9 @@
    "fork": false,
    "stars": 1,
    "language": "Nix",
-   "topics": []
+   "topics": [
+    "luau"
+   ]
   },
   {
    "name": "compliance",
@@ -176,7 +178,9 @@
    "fork": false,
    "stars": 1,
    "language": "Nix",
-   "topics": []
+   "topics": [
+    "luau"
+   ]
   },
   {
    "name": "Lazalith",
