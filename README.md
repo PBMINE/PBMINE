@@ -1,20 +1,25 @@
-### Hi there fellow devoloper 👋
-### How is it going?
+<div align="center">
 
-I'll say that, I was a unconventional person ever!
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/hero-dark.svg"><img src="assets/hero-light.svg" width="100%" alt="Hai, I&#x27;m PBMINE"></picture>
 
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/social-l-dark.svg"><img src="assets/social-l-light.svg" width="36.316%" alt=""></picture><a href="https://x.com/PBLIKEMINE"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/social-1-dark.svg"><img src="assets/social-1-light.svg" width="10.814%" alt="x"></picture></a><a href="https://discord.com/users/774961205013905409"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/social-2-dark.svg"><img src="assets/social-2-light.svg" width="16.552%" alt="discord"></picture></a><picture><source media="(prefers-color-scheme: dark)" srcset="assets/social-r-dark.svg"><img src="assets/social-r-light.svg" width="36.316%" alt=""></picture>
 
-<!--
-**PBMINE/PBMINE** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/about-dark.svg"><img src="assets/about-light.svg" width="100%" alt="About me"></picture>
 
-Here are some ideas to get you started:
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/stack-dark.svg"><img src="assets/stack-light.svg" width="100%" alt="What I know"></picture>
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+<a href="https://github.com/PBMINE/compliance"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/project-compliance-dark.svg"><img src="assets/project-compliance-light.svg" width="49%" alt="compliance"></picture></a>&nbsp;<a href="https://github.com/PBMINE/compli-tools"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/project-compli-tools-dark.svg"><img src="assets/project-compli-tools-light.svg" width="49%" alt="compli-tools"></picture></a>
+
+<a href="https://github.com/PBMINE/pbmine.github.io"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/project-pbmine-github-io-dark.svg"><img src="assets/project-pbmine-github-io-light.svg" width="49%" alt="pbmine.github.io"></picture></a>&nbsp;<a href="https://github.com/PBMINE/zune-nix"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/project-zune-nix-dark.svg"><img src="assets/project-zune-nix-light.svg" width="49%" alt="zune-nix"></picture></a>
+
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/stats-dark.svg"><img src="assets/stats-light.svg" width="100%" alt="GitHub activity"></picture>
+
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/streak-dark.svg"><img src="assets/streak-light.svg" width="100%" alt="Streak"></picture>
+
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/button-l-dark.svg"><img src="assets/button-l-light.svg" width="25.821%" alt=""></picture><a href="https://pbmine.dev"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/button-1-dark.svg"><img src="assets/button-1-light.svg" width="22.417%" alt="My website"></picture></a><a href="https://github.com/PBMINE?tab=repositories"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/button-2-dark.svg"><img src="assets/button-2-light.svg" width="25.939%" alt="All repositories"></picture></a><picture><source media="(prefers-color-scheme: dark)" srcset="assets/button-r-dark.svg"><img src="assets/button-r-light.svg" width="25.821%" alt=""></picture>
+
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/wave-dark.svg"><img src="assets/wave-light.svg" width="100%" alt=""></picture>
+
+<a href="https://metawka.github.io/expressive-profile/?from=PBMINE"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/credit-dark.svg"><img src="assets/credit-light.svg" width="auto" alt="Made with Expressive Profile"></picture></a>
+
+</div>
